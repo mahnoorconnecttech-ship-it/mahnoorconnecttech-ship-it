@@ -1,16 +1,15 @@
 ## Hi there 👋
+I'm Mahnoor, a Psychology student and Cybersecurity enthusiast. 
 
-<!--
-**mahnoorconnecttech-ship-it/mahnoorconnecttech-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🧠 **The Intersection:** I study human behavior and I'm deeply interested in how it intersects with security — social engineering, phishing psychology, and the human factor in cyber defense. 
 
-Here are some ideas to get you started:
+🔐 **Currently Exploring:**
+- Linux basics and networking fundamentals
+- GitHub and open-source collaboration
+- The psychology behind cyber attacks
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 **My Goal:** To explore the human element in cybersecurity and build a foundation in tech while bringing a unique psychological perspective to the table. 
+
+📫 **Connect with me:** www.linkedin.com/in/mahnoor-9981b3359
+
+
